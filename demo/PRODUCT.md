@@ -1,0 +1,1 @@
+Maré é um instrumento audiovisual experimental para ouvir paisagens sintetizadas. O visitante pode abrir três cenas, ouvir, ajustar intensidade e pausar o movimento. Interface em português, sem login, cobrança, telemetria ou mídia externa.

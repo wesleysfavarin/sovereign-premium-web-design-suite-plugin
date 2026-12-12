@@ -1,0 +1,405 @@
+{
+  "site": "copper-no-7",
+  "when": "2026-11-22T09:44:18.481Z",
+  "budgets": {
+    "desktopP95": 20,
+    "mobileP95": 40,
+    "localBytes": 1572864,
+    "consoleErrors": 0,
+    "mobileKeepShare": 0.6
+  },
+  "chrome": "158.0.8127.36",
+  "runs": {
+    "desktop": {
+      "name": "desktop",
+      "ok": true,
+      "mode": "webgl2",
+      "lenis": true,
+      "framesBeforeScroll": 151,
+      "scrollable": 9808,
+      "rafSamples": 318,
+      "fps": 59.9,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "maxMs": 16.8,
+      "drawn": 60000,
+      "minDrawn": 60000,
+      "total": 60000,
+      "shed": 0,
+      "restored": 0,
+      "frames": 344,
+      "budgetP95": 20,
+      "p95Pass": true,
+      "shots": [
+        "shots/desktop-00.png",
+        "shots/desktop-25.png",
+        "shots/desktop-50.png",
+        "shots/desktop-75.png",
+        "shots/desktop-100.png"
+      ],
+      "consoleErrors": [],
+      "weight": {
+        "localBytes": 370550,
+        "cdnBytes": 371667,
+        "localFiles": [
+          [
+            "/",
+            2764
+          ],
+          [
+            "/style.css",
+            17587
+          ],
+          [
+            "/main.js",
+            5667
+          ],
+          [
+            "/config.js",
+            6399
+          ],
+          [
+            "/validate.js",
+            1970
+          ],
+          [
+            "/page.js",
+            9595
+          ],
+          [
+            "/flight.js",
+            2225
+          ],
+          [
+            "/assemble.js",
+            24759
+          ],
+          [
+            "/assets/notes-1-720.webp",
+            21183
+          ],
+          [
+            "/assets/notes-2-720.webp",
+            22851
+          ],
+          [
+            "/assets/product.jpg",
+            87200
+          ],
+          [
+            "/assets/shape-cardamom.jpg",
+            26368
+          ],
+          [
+            "/assets/shape-rose.jpg",
+            28744
+          ],
+          [
+            "/assets/shape-amber.jpg",
+            40820
+          ],
+          [
+            "/assets/notes-3-720.webp",
+            25293
+          ],
+          [
+            "/assets/collection-1.webp",
+            15227
+          ],
+          [
+            "/assets/collection-2.webp",
+            16421
+          ],
+          [
+            "/assets/collection-3.webp",
+            15477
+          ]
+        ],
+        "cdnFiles": [
+          [
+            "https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js",
+            5329
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/MotionPathPlugin.min.js",
+            8896
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js",
+            16376
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js",
+            25963
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+            103428
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.js",
+            211675
+          ]
+        ]
+      }
+    },
+    "mobile": {
+      "name": "mobile",
+      "ok": true,
+      "mode": "webgl2",
+      "lenis": true,
+      "framesBeforeScroll": 151,
+      "scrollable": 10822,
+      "rafSamples": 319,
+      "fps": 59.9,
+      "medianMs": 16.7,
+      "p95Ms": 16.7,
+      "maxMs": 16.8,
+      "drawn": 25000,
+      "minDrawn": 25000,
+      "total": 25000,
+      "shed": 0,
+      "restored": 0,
+      "frames": 315,
+      "budgetP95": 40,
+      "p95Pass": true,
+      "shots": [
+        "shots/mobile-00.png",
+        "shots/mobile-25.png",
+        "shots/mobile-50.png",
+        "shots/mobile-75.png",
+        "shots/mobile-100.png"
+      ],
+      "consoleErrors": [],
+      "weight": {
+        "localBytes": 452956,
+        "cdnBytes": 371670,
+        "localFiles": [
+          [
+            "/style.css",
+            17587
+          ],
+          [
+            "/",
+            2764
+          ],
+          [
+            "/main.js",
+            5667
+          ],
+          [
+            "/config.js",
+            6399
+          ],
+          [
+            "/validate.js",
+            1970
+          ],
+          [
+            "/flight.js",
+            2225
+          ],
+          [
+            "/page.js",
+            9595
+          ],
+          [
+            "/assemble.js",
+            24759
+          ],
+          [
+            "/assets/notes-1-1200.webp",
+            42285
+          ],
+          [
+            "/assets/notes-2-1200.webp",
+            52257
+          ],
+          [
+            "/assets/product.jpg",
+            87200
+          ],
+          [
+            "/assets/shape-cardamom.jpg",
+            26368
+          ],
+          [
+            "/assets/shape-rose.jpg",
+            28744
+          ],
+          [
+            "/assets/shape-amber.jpg",
+            40820
+          ],
+          [
+            "/assets/notes-3-1200.webp",
+            57191
+          ],
+          [
+            "/assets/collection-1.webp",
+            15227
+          ],
+          [
+            "/assets/collection-2.webp",
+            16421
+          ],
+          [
+            "/assets/collection-3.webp",
+            15477
+          ]
+        ],
+        "cdnFiles": [
+          [
+            "https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js",
+            5330
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js",
+            25970
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/MotionPathPlugin.min.js",
+            8896
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js",
+            16369
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+            103428
+          ],
+          [
+            "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.js",
+            211677
+          ]
+        ]
+      }
+    },
+    "reduced": {
+      "mode": "reduced-motion",
+      "p": 1,
+      "canvasInk": 154303,
+      "canvasInkAfterResize": 118959,
+      "headline": {
+        "found": true,
+        "opacity": 1,
+        "visible": true
+      },
+      "shot": "shots/reduced.png",
+      "consoleErrors": []
+    },
+    "noWebgl": {
+      "noWebgl": true,
+      "mode": "fallback-image",
+      "naturalWidth": 1440,
+      "visible": true,
+      "headline": {
+        "found": true,
+        "opacity": 1,
+        "visible": true
+      },
+      "fallbackOnDisk": true,
+      "shot": "shots/no-webgl.png",
+      "consoleErrors": []
+    }
+  },
+  "thirdPartyHosts": [
+    "cdn.jsdelivr.net"
+  ],
+  "consoleErrors": {
+    "desktop": [],
+    "mobile": [],
+    "reduced": [],
+    "noWebgl": []
+  },
+  "warnings": [],
+  "checks": [
+    {
+      "name": "reduced motion: finished shape on the canvas",
+      "pass": true,
+      "detail": "mode=reduced-motion, uProgress=1, canvas ink px=154303"
+    },
+    {
+      "name": "reduced motion: shape survives a resize",
+      "pass": true,
+      "detail": "canvas ink px after resize=118959"
+    },
+    {
+      "name": "reduced motion: headline readable",
+      "pass": true,
+      "detail": "h1 found=true, visible=true, opacity=1"
+    },
+    {
+      "name": "WebGL disabled shows fallback",
+      "pass": true,
+      "detail": "hero.no-webgl=true, mode=fallback-image, img visible=true, naturalWidth=1440"
+    },
+    {
+      "name": "WebGL disabled: headline readable",
+      "pass": true,
+      "detail": "h1 found=true, visible=true, opacity=1, nav bars=1"
+    },
+    {
+      "name": "desktop mode is webgl2",
+      "pass": true,
+      "detail": "mode=webgl2"
+    },
+    {
+      "name": "desktop frames reached 120",
+      "pass": true,
+      "detail": "frames=344"
+    },
+    {
+      "name": "desktop p95 frame <= 20 ms",
+      "pass": true,
+      "detail": "p95=16.8 ms, median=16.7 ms (59.9 fps), max=16.8 ms"
+    },
+    {
+      "name": "mobile mode is webgl2",
+      "pass": true,
+      "detail": "mode=webgl2"
+    },
+    {
+      "name": "mobile frames reached 120",
+      "pass": true,
+      "detail": "frames=315"
+    },
+    {
+      "name": "mobile p95 frame <= 40 ms",
+      "pass": true,
+      "detail": "p95=16.7 ms, median=16.7 ms (59.9 fps), max=16.8 ms"
+    },
+    {
+      "name": "desktop draws every dot (shed = 0)",
+      "pass": true,
+      "detail": "drawn 60000/60000, lowest 60000, shed events 0, restored 0"
+    },
+    {
+      "name": "mobile keeps at least 60% of its dots",
+      "pass": true,
+      "detail": "drawn 25000/25000, lowest 25000 (100%), shed events 0, restored 0"
+    },
+    {
+      "name": "desktop page weight <= 1.5 MiB",
+      "pass": true,
+      "detail": "local 0.35 MiB, CDN 0.35 MiB"
+    },
+    {
+      "name": "mobile page weight <= 1.5 MiB",
+      "pass": true,
+      "detail": "local 0.43 MiB, CDN 0.35 MiB"
+    },
+    {
+      "name": "third-party requests only to cdn.jsdelivr.net",
+      "pass": true,
+      "detail": "cdn.jsdelivr.net"
+    },
+    {
+      "name": "console errors = 0 (all four runs)",
+      "pass": true,
+      "detail": "none"
+    }
+  ],
+  "pass": true
+}

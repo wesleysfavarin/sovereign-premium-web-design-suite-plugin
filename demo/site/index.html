@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore o Maré, um instrumento audiovisual de três paisagens. Escute acordes, mude o relevo e crie seu próprio ambiente sonoro.">
+<title>Maré — Paisagens sonoras</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='9' fill='%23ee4a25'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main" class="skip skip-link">Ir à paisagem</a>
+<header>
+<a href="#cena" class="brand" aria-label="Maré, início"><svg width="39" height="33" viewBox="0 0 39 33" aria-hidden="true"><path d="M1 12Q8 2 19 10T38 7M1 19Q8 9 19 17T38 14M1 26Q8 16 19 24T38 21" stroke="currentColor" stroke-width="3.9" fill="none"/></svg>Maré</a>
+<span class="label top">Estúdio de som generativo</span>
+<nav><a href="#colecao">Paisagens</a><button id="about" aria-haspopup="dialog">Sobre <span aria-hidden="true">↗</span></button></nav>
+</header>
+<main id="main" tabindex="-1">
+<section id="cena" aria-label="Instrumento audiovisual">
+<div class="sky" aria-hidden="true"><div class="sun"></div></div>
+<canvas aria-hidden="true"></canvas><div class="dust" aria-hidden="true"></div>
+<div class="title">
+<div class="label issue"><b></b>Paisagem sonora <span id="count">01 / 03</span></div>
+<h1 aria-live="polite">Dunas</h1>
+<div class="sound"><button id="listen"><span id="play" aria-hidden="true"></span><span id="action">Ouvir</span></button>
+<div class="wave" aria-hidden="true"></div><span id="tone">110 Hz</span></div>
+<noscript>Ative o JavaScript para experimentar o som e o movimento.</noscript>
+</div>
+<div class="controls">
+<div class="arrows"><button id="prev" aria-label="Paisagem anterior">←</button><button id="next" aria-label="Próxima paisagem">→</button></div>
+<div class="mix"><label for="level" class="label">Intensidade</label><input type="range" min="0" max="100" id="level" value="48"><output for="level">48%</output></div>
+<button id="pause"><span class="pause-icon" aria-hidden="true"></span><span id="pausetxt">Pausar movimento</span></button>
+</div>
+</section>
+<section id="colecao" aria-labelledby="ctitle">
+<div class="label">Maré &nbsp;/&nbsp; Série 01</div>
+<h2 id="ctitle">Paisagens</h2>
+<div class="tracks">
+<a href="#cena" data-index="0"><span>01</span><strong>Dunas</strong><em>Vento quente sobre a areia</em><span>110 Hz &nbsp; ↗</span></a>
+<a href="#cena" data-index="1"><span>02</span><strong>Bruma</strong><em>Uma manhã fria na serra</em><span>147 Hz &nbsp; ↗</span></a>
+<a href="#cena" data-index="2"><span>03</span><strong>Maré alta</strong><em>O pulso lento do oceano</em><span>196 Hz &nbsp; ↗</span></a>
+</div>
+</section></main>
+<dialog aria-labelledby="abouttitle"><form method="dialog"><button aria-label="Fechar">×</button></form><h2 id="abouttitle">Sobre o Maré</h2>
+<p>Um sintetizador em forma de paisagem. Cada relevo tem um acorde próprio, criado aqui no navegador.</p><p>Toque em Ouvir para começar. Ajuste a intensidade para mudar o volume e a altura das ondas. Use as setas para trocar de paisagem.</p><p>O som só começa com seu toque. Nada é gravado.</p></dialog>
+<script src="motion-core.js"></script><script src="instrument.js"></script></body></html>

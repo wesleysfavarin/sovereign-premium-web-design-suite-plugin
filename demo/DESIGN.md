@@ -1,0 +1,1 @@
+Cartaz interativo com sol de tinta, relevos topográficos em perspectiva, céu de papel e contraste de tinta escura. Um instrumento, três cenas. Corpo em Instrument Sans e títulos em Bricolage Grotesque. Sem rede externa. Foco visível, controle de movimento e alternativas a gestos.
